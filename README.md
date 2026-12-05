@@ -12,6 +12,8 @@ A flat case whose pieces fit together with tabs and slots: a bottom, a bezel (a 
 four holes), a side and a back. It was drawn in SketchUp and exported to DXF; the SVG files were made from the DXF
 files with Inkscape.
 
+I cut mine from 3 mm (1/8 inch) plywood on a laser cutter. It could also be acrylic.
+
 ## The files
 
 | File | What |
@@ -22,7 +24,6 @@ files with Inkscape.
 
 ## What is not recorded
 
-- **The material and its thickness.** The drawings carry no note of either.
 - **What the case holds** beyond the SBC6120: nothing in the drawings says.
 - **Which of the two newest DXF files is the right one.** `... & back.dxf` and `... & back 2.dxf` differ in one
   place, and nothing records which one was used.
