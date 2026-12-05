@@ -1,0 +1,1038 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   inkscape:version="1.0 (4035a4f, 2020-05-01)"
+   sodipodi:docname="6120-bottom &amp; bezel &amp; side &amp; back.svg"
+   id="svg2488"
+   version="1.1"
+   height="297mm"
+   width="420mm"
+   viewBox="0 0 1587.4016 1122.5197">
+  <metadata
+     id="metadata2492">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <sodipodi:namedview
+     inkscape:current-layer="g2484"
+     inkscape:window-maximized="0"
+     inkscape:window-y="23"
+     inkscape:window-x="0"
+     inkscape:cy="665.33903"
+     inkscape:cx="654.1094"
+     inkscape:zoom="0.72248178"
+     inkscape:document-units="mm"
+     units="mm"
+     showgrid="false"
+     id="namedview2490"
+     inkscape:window-height="911"
+     inkscape:window-width="1882"
+     inkscape:pageshadow="2"
+     inkscape:pageopacity="0"
+     guidetolerance="10"
+     gridtolerance="10"
+     objecttolerance="10"
+     borderopacity="1"
+     bordercolor="#666666"
+     pagecolor="#ffffff" />
+  <defs
+     id="defs1774">
+    <marker
+       style="overflow:visible"
+       refY="0"
+       refX="0"
+       orient="auto"
+       id="DistanceX">
+      <path
+         id="path1762"
+         style="stroke:#000000;stroke-width:0.5"
+         d="M 3,-3 -3,3 M 0,-5 V 5" />
+    </marker>
+    <pattern
+       y="0"
+       x="0"
+       height="8"
+       width="8"
+       patternUnits="userSpaceOnUse"
+       id="Hatch">
+      <path
+         id="path1765"
+         linecap="square"
+         stroke-width="0.25"
+         stroke="#000000"
+         d="M8 4 l-4,4" />
+      <path
+         id="path1767"
+         linecap="square"
+         stroke-width="0.25"
+         stroke="#000000"
+         d="M6 2 l-4,4" />
+      <path
+         id="path1769"
+         linecap="square"
+         stroke-width="0.25"
+         stroke="#000000"
+         d="M4 0 l-4,4" />
+    </pattern>
+    <symbol
+       id="*MODEL_SPACE" />
+    <symbol
+       id="*PAPER_SPACE" />
+  </defs>
+  <g
+     id="g2480"
+     inkscape:label="0"
+     inkscape:groupmode="layer">
+    <path
+       id="path1912"
+       style="fill:none;stroke:#000000"
+       d="m 506.2474,1092.6526 h 37.79528" />
+    <path
+       id="path1914"
+       style="fill:none;stroke:#000000"
+       d="M 37.585984,858.32191 V 692.02261" />
+    <path
+       id="path1916"
+       style="fill:none;stroke:#000000"
+       d="m 1477.586,487.92821 v 166.2992" />
+    <path
+       id="path1918"
+       style="fill:none;stroke:#000000"
+       d="M 37.585984,450.13291 H 26.247404" />
+    <path
+       id="path1920"
+       style="fill:none;stroke:#000000"
+       d="m 971.12929,1092.6526 h 37.79531" />
+    <path
+       id="path1922"
+       style="fill:none;stroke:#000000"
+       d="m 26.247404,692.02261 h 11.33858" />
+    <path
+       id="path1924"
+       style="fill:none;stroke:#000000"
+       d="M 203.8852,1092.6526 V 1081.314" />
+    <path
+       id="path1926"
+       style="fill:none;stroke:#000000"
+       d="M 37.585984,1081.314 V 896.11711" />
+    <path
+       id="path1928"
+       style="fill:none;stroke:#000000"
+       d="m 506.2474,1081.314 v 11.3386" />
+    <path
+       id="path1930"
+       style="fill:none;stroke:#000000"
+       d="m 1477.586,692.02261 v 166.2993" />
+    <path
+       id="path1932"
+       style="fill:none;stroke:#000000"
+       d="m 166.08992,1081.314 v 11.3386" />
+    <path
+       id="path1934"
+       style="fill:none;stroke:#000000"
+       d="M 1488.9246,896.11711 H 1477.586" />
+    <path
+       id="path1936"
+       style="fill:none;stroke:#000000"
+       d="M 37.585984,264.93601 H 166.08992" />
+    <path
+       id="path1938"
+       style="fill:none;stroke:#000000"
+       d="M 166.08992,253.59751 H 203.8852" />
+    <path
+       id="path1940"
+       style="fill:none;stroke:#000000"
+       d="M 37.585984,1081.314 H 166.08992" />
+    <path
+       id="path1942"
+       style="fill:none;stroke:#000000"
+       d="M 1349.0821,1092.6526 V 1081.314" />
+    <path
+       id="path1944"
+       style="fill:none;stroke:#000000"
+       d="m 1477.586,654.22741 h 11.3386" />
+    <path
+       id="path1946"
+       style="fill:none;stroke:#000000"
+       d="M 37.585984,654.22741 H 26.247404" />
+    <path
+       id="path1948"
+       style="fill:none;stroke:#000000"
+       d="m 1488.9246,858.32191 v 37.7952" />
+    <path
+       id="path1950"
+       style="fill:none;stroke:#000000"
+       d="m 971.12929,264.93601 v -11.3385" />
+    <path
+       id="path1952"
+       style="fill:none;stroke:#000000"
+       d="m 324.83008,495.48721 v 377.9528" />
+    <path
+       id="path1954"
+       style="fill:none;stroke:#000000"
+       d="M 544.04268,1081.314 H 751.91669" />
+    <path
+       id="path1956"
+       style="fill:none;stroke:#000000"
+       d="m 1488.9246,450.13291 v 37.7953" />
+    <path
+       id="path1958"
+       style="fill:none;stroke:#000000"
+       d="m 1311.2868,1081.314 v 11.3386" />
+    <path
+       id="path1960"
+       style="fill:none;stroke:#000000"
+       d="M 37.585984,654.22741 V 487.92821" />
+    <path
+       id="path1962"
+       style="fill:none;stroke:#000000"
+       d="m 971.12929,1081.314 v 11.3386" />
+    <path
+       id="path1964"
+       style="fill:none;stroke:#000000"
+       d="M 166.08992,1092.6526 H 203.8852" />
+    <path
+       id="path1966"
+       style="fill:none;stroke:#000000"
+       d="m 1008.9246,253.59751 v 11.3385" />
+    <path
+       id="path1968"
+       style="fill:none;stroke:#000000"
+       d="m 26.247404,858.32191 v 37.7952" />
+    <path
+       id="path1970"
+       style="fill:none;stroke:#000000"
+       d="M 1269.712,495.48721 H 324.83008" />
+    <path
+       id="path1972"
+       style="fill:none;stroke:#000000"
+       d="M 544.04268,1092.6526 V 1081.314" />
+    <path
+       id="path1974"
+       style="fill:none;stroke:#000000"
+       d="M 1488.9246,692.02261 H 1477.586" />
+    <path
+       id="path1976"
+       style="fill:none;stroke:#000000"
+       d="m 26.247404,487.92821 h 11.33858" />
+    <path
+       id="path1978"
+       style="fill:none;stroke:#000000"
+       d="m 1477.586,450.13291 h 11.3386" />
+    <path
+       id="path1980"
+       style="fill:none;stroke:#000000"
+       d="m 1311.2868,1092.6526 h 37.7953" />
+    <path
+       id="path1982"
+       style="fill:none;stroke:#000000"
+       d="M 544.04268,264.93601 H 751.91669" />
+    <path
+       id="path1984"
+       style="fill:none;stroke:#000000"
+       d="m 1477.586,264.93601 v 185.1969" />
+    <path
+       id="path1986"
+       style="fill:none;stroke:#000000"
+       d="m 26.247404,654.22741 v 37.7952" />
+    <path
+       id="path1988"
+       style="fill:none;stroke:#000000"
+       d="M 1269.712,873.44001 V 495.48721" />
+    <path
+       id="path1990"
+       style="fill:none;stroke:#000000"
+       d="M 324.83008,873.44001 H 1269.712" />
+    <path
+       id="path1992"
+       style="fill:none;stroke:#000000"
+       d="m 26.247404,450.13291 v 37.7953" />
+    <path
+       id="path1994"
+       style="fill:none;stroke:#000000"
+       d="M 37.585984,450.13291 V 264.93601" />
+    <path
+       id="path1996"
+       style="fill:none;stroke:#000000"
+       d="m 1477.586,858.32191 h 11.3386" />
+    <path
+       id="path1998"
+       style="fill:none;stroke:#000000"
+       d="m 1008.9246,264.93601 h 145.5118" />
+    <path
+       id="path2000"
+       style="fill:none;stroke:#000000"
+       d="m 1488.9246,654.22741 v 37.7952" />
+    <path
+       id="path2002"
+       style="fill:none;stroke:#000000"
+       d="m 26.247404,896.11711 h 11.33858" />
+    <path
+       id="path2004"
+       style="fill:none;stroke:#000000"
+       d="m 506.2474,264.93601 v -11.3385" />
+    <path
+       id="path2006"
+       style="fill:none;stroke:#000000"
+       d="M 37.585984,858.32191 H 26.247404" />
+    <path
+       id="path2008"
+       style="fill:none;stroke:#000000"
+       d="M 1488.9246,487.92821 H 1477.586" />
+    <path
+       id="path2010"
+       style="fill:none;stroke:#000000"
+       d="M 1008.9246,1092.6526 V 1081.314" />
+    <path
+       id="path2012"
+       style="fill:none;stroke:#000000"
+       d="M 1477.586,896.11711 V 1081.314" />
+    <path
+       id="path2014"
+       style="fill:none;stroke:#000000"
+       d="M 1349.0821,1081.314 H 1477.586" />
+    <path
+       id="path2016"
+       style="fill:none;stroke:#000000"
+       d="m 1311.2868,264.93601 v -11.3385" />
+    <path
+       id="path2018"
+       style="fill:none;stroke:#000000"
+       d="m 506.2474,253.59751 h 37.79528" />
+    <path
+       id="path2020"
+       style="fill:none;stroke:#000000"
+       d="m 203.8852,253.59751 v 11.3385" />
+    <path
+       id="path2022"
+       style="fill:none;stroke:#000000"
+       d="m 1311.2868,253.59751 h 37.7953" />
+    <path
+       id="path2024"
+       style="fill:none;stroke:#000000"
+       d="M 1349.0821,264.93601 H 1477.586" />
+    <path
+       id="path2026"
+       style="fill:none;stroke:#000000"
+       d="m 971.12929,253.59751 h 37.79531" />
+    <path
+       id="path2028"
+       style="fill:none;stroke:#000000"
+       d="m 166.08992,264.93601 v -11.3385" />
+    <path
+       id="path2030"
+       style="fill:none;stroke:#000000"
+       d="m 544.04268,253.59751 v 11.3385" />
+    <path
+       id="path2032"
+       style="fill:none;stroke:#000000"
+       d="M 203.8852,264.93601 H 349.39701" />
+    <path
+       id="path2034"
+       style="fill:none;stroke:#000000"
+       d="m 1349.0821,253.59751 v 11.3385" />
+    <path
+       id="path2036"
+       style="fill:none;stroke:#000000"
+       d="m 608.29465,905.56601 -1.46732,0.1931" />
+    <path
+       id="path2038"
+       style="fill:none;stroke:#000000"
+       d="m 606.82733,905.75911 -1.36733,0.5664" />
+    <path
+       id="path2040"
+       style="fill:none;stroke:#000000"
+       d="m 605.46,906.32551 -1.17415,0.901" />
+    <path
+       id="path2042"
+       style="fill:none;stroke:#000000"
+       d="m 604.28585,907.22651 -0.90095,1.1741" />
+    <path
+       id="path2044"
+       style="fill:none;stroke:#000000"
+       d="m 603.3849,908.40061 -0.56637,1.3673" />
+    <path
+       id="path2046"
+       style="fill:none;stroke:#000000"
+       d="m 602.81853,909.76791 -0.19318,1.4673" />
+    <path
+       id="path2048"
+       style="fill:none;stroke:#000000"
+       d="m 602.62535,911.23521 0.19318,1.4674" />
+    <path
+       id="path2050"
+       style="fill:none;stroke:#000000"
+       d="m 602.81853,912.70261 0.56637,1.3673" />
+    <path
+       id="path2052"
+       style="fill:none;stroke:#000000"
+       d="m 603.3849,914.06991 0.90095,1.1741" />
+    <path
+       id="path2054"
+       style="fill:none;stroke:#000000"
+       d="m 604.28585,915.24401 1.17415,0.901" />
+    <path
+       id="path2056"
+       style="fill:none;stroke:#000000"
+       d="m 605.46,916.14501 1.36733,0.5664" />
+    <path
+       id="path2058"
+       style="fill:none;stroke:#000000"
+       d="m 606.82733,916.71141 1.46732,0.1931" />
+    <path
+       id="path2060"
+       style="fill:none;stroke:#000000"
+       d="m 608.29465,916.90451 1.46732,-0.1931" />
+    <path
+       id="path2062"
+       style="fill:none;stroke:#000000"
+       d="m 609.76197,916.71141 1.36732,-0.5664" />
+    <path
+       id="path2064"
+       style="fill:none;stroke:#000000"
+       d="m 611.12929,916.14501 1.17415,-0.901" />
+    <path
+       id="path2066"
+       style="fill:none;stroke:#000000"
+       d="m 612.30344,915.24401 0.90096,-1.1741" />
+    <path
+       id="path2068"
+       style="fill:none;stroke:#000000"
+       d="m 613.2044,914.06991 0.56636,-1.3673" />
+    <path
+       id="path2070"
+       style="fill:none;stroke:#000000"
+       d="m 613.77076,912.70261 0.19318,-1.4674" />
+    <path
+       id="path2072"
+       style="fill:none;stroke:#000000"
+       d="m 613.96394,911.23521 -0.19318,-1.4673" />
+    <path
+       id="path2074"
+       style="fill:none;stroke:#000000"
+       d="m 613.77076,909.76791 -0.56636,-1.3673" />
+    <path
+       id="path2076"
+       style="fill:none;stroke:#000000"
+       d="m 613.2044,908.40061 -0.90096,-1.1741" />
+    <path
+       id="path2078"
+       style="fill:none;stroke:#000000"
+       d="m 612.30344,907.22651 -1.17415,-0.901" />
+    <path
+       id="path2080"
+       style="fill:none;stroke:#000000"
+       d="m 611.12929,906.32551 -1.36732,-0.5664" />
+    <path
+       id="path2082"
+       style="fill:none;stroke:#000000"
+       d="m 609.76197,905.75911 -1.46732,-0.1931" />
+    <path
+       id="path2084"
+       style="fill:none;stroke:#000000"
+       d="m 987.76369,916.69801 1.3622,-0.5786" />
+    <path
+       id="path2086"
+       style="fill:none;stroke:#000000"
+       d="m 989.12589,916.11941 1.166,-0.9114" />
+    <path
+       id="path2088"
+       style="fill:none;stroke:#000000"
+       d="m 990.29189,915.20801 0.8905,-1.1822" />
+    <path
+       id="path2090"
+       style="fill:none;stroke:#000000"
+       d="m 991.18239,914.02581 0.554,-1.3723" />
+    <path
+       id="path2092"
+       style="fill:none;stroke:#000000"
+       d="m 991.73639,912.65351 0.1801,-1.469" />
+    <path
+       id="path2094"
+       style="fill:none;stroke:#000000"
+       d="m 991.91649,911.18451 -0.2063,-1.4656" />
+    <path
+       id="path2096"
+       style="fill:none;stroke:#000000"
+       d="m 991.71019,909.71891 -0.5786,-1.3622" />
+    <path
+       id="path2098"
+       style="fill:none;stroke:#000000"
+       d="m 991.13159,908.35671 -0.9115,-1.166" />
+    <path
+       id="path2100"
+       style="fill:none;stroke:#000000"
+       d="m 990.22009,907.19071 -1.1821,-0.8904" />
+    <path
+       id="path2102"
+       style="fill:none;stroke:#000000"
+       d="m 989.03799,906.30031 -1.3724,-0.5541" />
+    <path
+       id="path2104"
+       style="fill:none;stroke:#000000"
+       d="m 987.66559,905.74621 -1.469,-0.18" />
+    <path
+       id="path2106"
+       style="fill:none;stroke:#000000"
+       d="m 986.19659,905.56621 -1.4655,0.2063" />
+    <path
+       id="path2108"
+       style="fill:none;stroke:#000000"
+       d="m 984.73109,905.77251 -1.3622,0.5786" />
+    <path
+       id="path2110"
+       style="fill:none;stroke:#000000"
+       d="m 983.36889,906.35111 -1.166,0.9114" />
+    <path
+       id="path2112"
+       style="fill:none;stroke:#000000"
+       d="m 982.20289,907.26251 -0.8904,1.1822" />
+    <path
+       id="path2114"
+       style="fill:none;stroke:#000000"
+       d="m 981.31249,908.44471 -0.5541,1.3723" />
+    <path
+       id="path2116"
+       style="fill:none;stroke:#000000"
+       d="m 980.75839,909.81701 -0.1801,1.469" />
+    <path
+       id="path2118"
+       style="fill:none;stroke:#000000"
+       d="m 980.57829,911.28601 0.2064,1.4656" />
+    <path
+       id="path2120"
+       style="fill:none;stroke:#000000"
+       d="m 980.78469,912.75161 0.5785,1.3621" />
+    <path
+       id="path2122"
+       style="fill:none;stroke:#000000"
+       d="m 981.36319,914.11371 0.9115,1.1661" />
+    <path
+       id="path2124"
+       style="fill:none;stroke:#000000"
+       d="m 982.27469,915.27981 1.1822,0.8904" />
+    <path
+       id="path2126"
+       style="fill:none;stroke:#000000"
+       d="m 983.45689,916.17021 1.3723,0.5541" />
+    <path
+       id="path2128"
+       style="fill:none;stroke:#000000"
+       d="m 984.82919,916.72431 1.469,0.18" />
+    <path
+       id="path2130"
+       style="fill:none;stroke:#000000"
+       d="m 986.29819,916.90431 1.4655,-0.2063" />
+    <path
+       id="path2132"
+       style="fill:none;stroke:#000000"
+       d="m 612.30577,461.69841 0.90028,-1.1747" />
+    <path
+       id="path2134"
+       style="fill:none;stroke:#000000"
+       d="m 613.20605,460.52371 0.56557,-1.3676" />
+    <path
+       id="path2136"
+       style="fill:none;stroke:#000000"
+       d="m 613.77162,459.15611 0.19232,-1.4675" />
+    <path
+       id="path2138"
+       style="fill:none;stroke:#000000"
+       d="m 613.96394,457.68861 -0.19403,-1.4672" />
+    <path
+       id="path2140"
+       style="fill:none;stroke:#000000"
+       d="m 613.76991,456.22141 -0.56716,-1.367" />
+    <path
+       id="path2142"
+       style="fill:none;stroke:#000000"
+       d="m 613.20275,454.85441 -0.90164,-1.1736" />
+    <path
+       id="path2144"
+       style="fill:none;stroke:#000000"
+       d="m 612.30111,453.68081 -1.17468,-0.9003" />
+    <path
+       id="path2146"
+       style="fill:none;stroke:#000000"
+       d="m 611.12643,452.78051 -1.36765,-0.5655" />
+    <path
+       id="path2148"
+       style="fill:none;stroke:#000000"
+       d="m 609.75878,452.21501 -1.46743,-0.1923" />
+    <path
+       id="path2150"
+       style="fill:none;stroke:#000000"
+       d="m 608.29135,452.02271 -1.46721,0.194" />
+    <path
+       id="path2152"
+       style="fill:none;stroke:#000000"
+       d="m 606.82414,452.21671 -1.36699,0.5671" />
+    <path
+       id="path2154"
+       style="fill:none;stroke:#000000"
+       d="m 605.45715,452.78381 -1.17363,0.9017" />
+    <path
+       id="path2156"
+       style="fill:none;stroke:#000000"
+       d="m 604.28352,453.68551 -0.90027,1.1747" />
+    <path
+       id="path2158"
+       style="fill:none;stroke:#000000"
+       d="m 603.38325,454.86021 -0.56557,1.3676" />
+    <path
+       id="path2160"
+       style="fill:none;stroke:#000000"
+       d="m 602.81768,456.22781 -0.19232,1.4674" />
+    <path
+       id="path2162"
+       style="fill:none;stroke:#000000"
+       d="m 602.62536,457.69521 0.19403,1.4672" />
+    <path
+       id="path2164"
+       style="fill:none;stroke:#000000"
+       d="m 602.81939,459.16241 0.56716,1.367" />
+    <path
+       id="path2166"
+       style="fill:none;stroke:#000000"
+       d="m 603.38655,460.52941 0.90164,1.1737" />
+    <path
+       id="path2168"
+       style="fill:none;stroke:#000000"
+       d="m 604.28819,461.70311 1.17467,0.9002" />
+    <path
+       id="path2170"
+       style="fill:none;stroke:#000000"
+       d="m 605.46286,462.60331 1.36765,0.5656" />
+    <path
+       id="path2172"
+       style="fill:none;stroke:#000000"
+       d="m 606.83051,463.16891 1.46744,0.1923" />
+    <path
+       id="path2174"
+       style="fill:none;stroke:#000000"
+       d="m 608.29795,463.36121 1.4672,-0.194" />
+    <path
+       id="path2176"
+       style="fill:none;stroke:#000000"
+       d="m 609.76515,463.16721 1.367,-0.5672" />
+    <path
+       id="path2178"
+       style="fill:none;stroke:#000000"
+       d="m 611.13215,462.60001 1.17362,-0.9016" />
+    <path
+       id="path2180"
+       style="fill:none;stroke:#000000"
+       d="m 989.53669,462.30951 1.083,-1.0087" />
+    <path
+       id="path2182"
+       style="fill:none;stroke:#000000"
+       d="m 990.61969,461.30081 0.7851,-1.2546" />
+    <path
+       id="path2184"
+       style="fill:none;stroke:#000000"
+       d="m 991.40479,460.04621 0.4336,-1.4151" />
+    <path
+       id="path2186"
+       style="fill:none;stroke:#000000"
+       d="m 991.83839,458.63111 0.053,-1.479" />
+    <path
+       id="path2188"
+       style="fill:none;stroke:#000000"
+       d="m 991.89089,457.15211 -0.332,-1.4423" />
+    <path
+       id="path2190"
+       style="fill:none;stroke:#000000"
+       d="m 991.55889,455.70981 -0.694,-1.3072" />
+    <path
+       id="path2192"
+       style="fill:none;stroke:#000000"
+       d="m 990.86489,454.40261 -1.0086,-1.083" />
+    <path
+       id="path2194"
+       style="fill:none;stroke:#000000"
+       d="m 989.85629,453.31961 -1.2547,-0.785" />
+    <path
+       id="path2196"
+       style="fill:none;stroke:#000000"
+       d="m 988.60159,452.53461 -1.415,-0.4336" />
+    <path
+       id="path2198"
+       style="fill:none;stroke:#000000"
+       d="m 987.18659,452.10101 -1.479,-0.053" />
+    <path
+       id="path2200"
+       style="fill:none;stroke:#000000"
+       d="m 985.70759,452.04841 -1.4423,0.332" />
+    <path
+       id="path2202"
+       style="fill:none;stroke:#000000"
+       d="m 984.26529,452.38041 -1.3072,0.694" />
+    <path
+       id="path2204"
+       style="fill:none;stroke:#000000"
+       d="m 982.95809,453.07441 -1.083,1.0087" />
+    <path
+       id="path2206"
+       style="fill:none;stroke:#000000"
+       d="m 981.87509,454.08311 -0.7851,1.2546" />
+    <path
+       id="path2208"
+       style="fill:none;stroke:#000000"
+       d="m 981.08999,455.33771 -0.4335,1.4151" />
+    <path
+       id="path2210"
+       style="fill:none;stroke:#000000"
+       d="m 980.65649,456.75281 -0.053,1.479" />
+    <path
+       id="path2212"
+       style="fill:none;stroke:#000000"
+       d="m 980.60389,458.23181 0.332,1.4423" />
+    <path
+       id="path2214"
+       style="fill:none;stroke:#000000"
+       d="m 980.93589,459.67411 0.694,1.3071" />
+    <path
+       id="path2216"
+       style="fill:none;stroke:#000000"
+       d="m 981.62989,460.98121 1.0087,1.0831" />
+    <path
+       id="path2218"
+       style="fill:none;stroke:#000000"
+       d="m 982.63859,462.06431 1.2546,0.785" />
+    <path
+       id="path2220"
+       style="fill:none;stroke:#000000"
+       d="m 983.89319,462.84931 1.415,0.4336" />
+    <path
+       id="path2222"
+       style="fill:none;stroke:#000000"
+       d="m 985.30819,463.28291 1.4791,0.053" />
+    <path
+       id="path2224"
+       style="fill:none;stroke:#000000"
+       d="m 986.78729,463.33551 1.4422,-0.3321" />
+    <path
+       id="path2226"
+       style="fill:none;stroke:#000000"
+       d="m 988.22949,463.00341 1.3072,-0.6939" />
+    <path
+       id="path2228"
+       style="fill:none;stroke:#000000"
+       d="M 203.8852,1081.314 H 349.39701" />
+    <path
+       id="path2230"
+       style="fill:none;stroke:#000000"
+       d="m 1008.9246,1081.314 h 145.5118" />
+    <path
+       id="path2232"
+       style="fill:none;stroke:#000000"
+       d="m 751.91669,1081.314 v -15.1181" />
+    <path
+       id="path2234"
+       style="fill:none;stroke:#000000"
+       d="m 751.91669,1066.1959 h -4.7244" />
+    <path
+       id="path2236"
+       style="fill:none;stroke:#000000"
+       d="m 747.19229,1066.1959 v -9.4488" />
+    <path
+       id="path2238"
+       style="fill:none;stroke:#000000"
+       d="m 747.19229,1056.7471 h 4.7244" />
+    <path
+       id="path2240"
+       style="fill:none;stroke:#000000"
+       d="m 751.91669,1056.7471 v -1.8898" />
+    <path
+       id="path2242"
+       style="fill:none;stroke:#000000"
+       d="m 751.91669,1054.8573 h 11.3386" />
+    <path
+       id="path2244"
+       style="fill:none;stroke:#000000"
+       d="m 763.25529,1054.8573 v 1.8898" />
+    <path
+       id="path2246"
+       style="fill:none;stroke:#000000"
+       d="m 763.25529,1056.7471 h 4.7244" />
+    <path
+       id="path2248"
+       style="fill:none;stroke:#000000"
+       d="m 767.97969,1056.7471 v 9.4488" />
+    <path
+       id="path2250"
+       style="fill:none;stroke:#000000"
+       d="m 767.97969,1066.1959 h -4.7244" />
+    <path
+       id="path2252"
+       style="fill:none;stroke:#000000"
+       d="m 763.25529,1081.314 h 207.874" />
+    <path
+       id="path2254"
+       style="fill:none;stroke:#000000"
+       d="m 763.25529,1066.1959 v 15.1181" />
+    <path
+       id="path2256"
+       style="fill:none;stroke:#000000"
+       d="m 751.91669,264.93601 v 15.1181" />
+    <path
+       id="path2258"
+       style="fill:none;stroke:#000000"
+       d="m 751.91669,280.05411 h -4.7244" />
+    <path
+       id="path2260"
+       style="fill:none;stroke:#000000"
+       d="m 747.19229,280.05411 v 9.4489" />
+    <path
+       id="path2262"
+       style="fill:none;stroke:#000000"
+       d="m 747.19229,289.50301 h 4.7244" />
+    <path
+       id="path2264"
+       style="fill:none;stroke:#000000"
+       d="m 751.91669,289.50301 v 1.8897" />
+    <path
+       id="path2266"
+       style="fill:none;stroke:#000000"
+       d="m 751.91669,291.39271 h 11.3386" />
+    <path
+       id="path2268"
+       style="fill:none;stroke:#000000"
+       d="m 763.25529,291.39271 v -1.8897" />
+    <path
+       id="path2270"
+       style="fill:none;stroke:#000000"
+       d="m 763.25529,289.50301 h 4.7244" />
+    <path
+       id="path2272"
+       style="fill:none;stroke:#000000"
+       d="m 767.97969,289.50301 v -9.4489" />
+    <path
+       id="path2274"
+       style="fill:none;stroke:#000000"
+       d="m 767.97969,280.05411 h -4.7244" />
+    <path
+       id="path2276"
+       style="fill:none;stroke:#000000"
+       d="m 763.25529,264.93601 h 207.874" />
+    <path
+       id="path2278"
+       style="fill:none;stroke:#000000"
+       d="m 763.25529,280.05411 v -15.1181" />
+    <path
+       id="path2280"
+       style="fill:none;stroke:#000000"
+       d="m 349.39701,1081.314 v -15.1181" />
+    <path
+       id="path2282"
+       style="fill:none;stroke:#000000"
+       d="M 349.39701,1066.1959 H 344.6726" />
+    <path
+       id="path2284"
+       style="fill:none;stroke:#000000"
+       d="m 344.6726,1066.1959 v -9.4488" />
+    <path
+       id="path2286"
+       style="fill:none;stroke:#000000"
+       d="m 344.6726,1056.7471 h 4.72441" />
+    <path
+       id="path2288"
+       style="fill:none;stroke:#000000"
+       d="m 349.39701,1056.7471 v -1.8898" />
+    <path
+       id="path2290"
+       style="fill:none;stroke:#000000"
+       d="m 349.39701,1054.8573 h 11.33858" />
+    <path
+       id="path2292"
+       style="fill:none;stroke:#000000"
+       d="m 360.73559,1054.8573 v 1.8898" />
+    <path
+       id="path2294"
+       style="fill:none;stroke:#000000"
+       d="M 360.73559,1056.7471 H 365.46" />
+    <path
+       id="path2296"
+       style="fill:none;stroke:#000000"
+       d="m 365.46,1056.7471 v 9.4488" />
+    <path
+       id="path2298"
+       style="fill:none;stroke:#000000"
+       d="m 365.46,1066.1959 h -4.72441" />
+    <path
+       id="path2300"
+       style="fill:none;stroke:#000000"
+       d="M 360.73559,1081.314 H 506.2474" />
+    <path
+       id="path2302"
+       style="fill:none;stroke:#000000"
+       d="m 360.73559,1066.1959 v 15.1181" />
+    <path
+       id="path2304"
+       style="fill:none;stroke:#000000"
+       d="M 360.73559,264.93601 H 506.2474" />
+    <path
+       id="path2306"
+       style="fill:none;stroke:#000000"
+       d="m 360.73559,264.93601 v 15.1181" />
+    <path
+       id="path2308"
+       style="fill:none;stroke:#000000"
+       d="M 360.73559,280.05411 H 365.46" />
+    <path
+       id="path2310"
+       style="fill:none;stroke:#000000"
+       d="m 365.46,280.05411 v 9.4489" />
+    <path
+       id="path2312"
+       style="fill:none;stroke:#000000"
+       d="m 365.46,289.50301 h -4.72441" />
+    <path
+       id="path2314"
+       style="fill:none;stroke:#000000"
+       d="m 360.73559,289.50301 v 3.7795" />
+    <path
+       id="path2316"
+       style="fill:none;stroke:#000000"
+       d="M 360.73559,293.28251 H 349.39701" />
+    <path
+       id="path2318"
+       style="fill:none;stroke:#000000"
+       d="m 349.39701,293.28251 v -3.7795" />
+    <path
+       id="path2320"
+       style="fill:none;stroke:#000000"
+       d="M 349.39701,289.50301 H 344.6726" />
+    <path
+       id="path2322"
+       style="fill:none;stroke:#000000"
+       d="m 344.6726,289.50301 v -9.4489" />
+    <path
+       id="path2324"
+       style="fill:none;stroke:#000000"
+       d="m 344.6726,280.05411 h 4.72441" />
+    <path
+       id="path2326"
+       style="fill:none;stroke:#000000"
+       d="m 349.39701,280.05411 v -15.1181" />
+    <path
+       id="path2328"
+       style="fill:none;stroke:#000000"
+       d="m 1154.4364,264.93601 v 15.1181" />
+    <path
+       id="path2330"
+       style="fill:none;stroke:#000000"
+       d="m 1154.4364,280.05411 h -4.7244" />
+    <path
+       id="path2332"
+       style="fill:none;stroke:#000000"
+       d="m 1149.712,280.05411 v 9.4489" />
+    <path
+       id="path2334"
+       style="fill:none;stroke:#000000"
+       d="m 1149.712,289.50301 h 4.7244" />
+    <path
+       id="path2336"
+       style="fill:none;stroke:#000000"
+       d="m 1154.4364,289.50301 v 1.8897" />
+    <path
+       id="path2338"
+       style="fill:none;stroke:#000000"
+       d="m 1154.4364,291.39271 h 11.3386" />
+    <path
+       id="path2340"
+       style="fill:none;stroke:#000000"
+       d="m 1165.775,291.39271 v -1.8897" />
+    <path
+       id="path2342"
+       style="fill:none;stroke:#000000"
+       d="m 1165.775,289.50301 h 4.7244" />
+    <path
+       id="path2344"
+       style="fill:none;stroke:#000000"
+       d="m 1170.4994,289.50301 v -9.4489" />
+    <path
+       id="path2346"
+       style="fill:none;stroke:#000000"
+       d="m 1170.4994,280.05411 h -4.7244" />
+    <path
+       id="path2348"
+       style="fill:none;stroke:#000000"
+       d="m 1165.775,264.93601 h 145.5118" />
+    <path
+       id="path2350"
+       style="fill:none;stroke:#000000"
+       d="m 1165.775,280.05411 v -15.1181" />
+    <path
+       id="path2352"
+       style="fill:none;stroke:#000000"
+       d="m 1154.4364,1081.314 v -15.1181" />
+    <path
+       id="path2354"
+       style="fill:none;stroke:#000000"
+       d="m 1154.4364,1066.1959 h -4.7244" />
+    <path
+       id="path2356"
+       style="fill:none;stroke:#000000"
+       d="m 1149.712,1066.1959 v -9.4488" />
+    <path
+       id="path2358"
+       style="fill:none;stroke:#000000"
+       d="m 1149.712,1056.7471 h 4.7244" />
+    <path
+       id="path2360"
+       style="fill:none;stroke:#000000"
+       d="m 1154.4364,1056.7471 v -1.8898" />
+    <path
+       id="path2362"
+       style="fill:none;stroke:#000000"
+       d="m 1154.4364,1054.8573 h 11.3386" />
+    <path
+       id="path2364"
+       style="fill:none;stroke:#000000"
+       d="m 1165.775,1054.8573 v 1.8898" />
+    <path
+       id="path2366"
+       style="fill:none;stroke:#000000"
+       d="m 1165.775,1056.7471 h 4.7244" />
+    <path
+       id="path2368"
+       style="fill:none;stroke:#000000"
+       d="m 1170.4994,1056.7471 v 9.4488" />
+    <path
+       id="path2370"
+       style="fill:none;stroke:#000000"
+       d="m 1170.4994,1066.1959 h -4.7244" />
+    <path
+       id="path2372"
+       style="fill:none;stroke:#000000"
+       d="m 1165.775,1081.314 h 145.5118" />
+    <path
+       id="path2374"
+       style="fill:none;stroke:#000000"
+       d="m 1165.775,1066.1959 v 15.1181" />
+  </g>
+  <g
+     id="g2482"
+     inkscape:label="PROFILEEDGES"
+     inkscape:groupmode="layer" />
+  <g
+     id="g2484"
+     inkscape:label="SECTIONCUTEDGES"
+     inkscape:groupmode="layer" />
+  <desc
+     id="desc2486">6120-bottom &amp; bezel &amp; side &amp; back.dxf - scale = 1.000000, origin = (0.000000, 0.000000), method = manual</desc>
+</svg>

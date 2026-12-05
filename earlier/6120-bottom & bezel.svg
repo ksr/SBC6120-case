@@ -1,0 +1,398 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   inkscape:version="1.0 (4035a4f, 2020-05-01)"
+   sodipodi:docname="6120-bottom &amp; bezel.svg"
+   id="svg2694"
+   version="1.1"
+   height="297mm"
+   width="420mm"
+   viewBox="0 0 1587.4016 1122.5197">
+  <metadata
+     id="metadata2698">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <sodipodi:namedview
+     inkscape:current-layer="g2686"
+     inkscape:window-maximized="0"
+     inkscape:window-y="0"
+     inkscape:window-x="0"
+     inkscape:cy="632.06369"
+     inkscape:cx="805.05887"
+     inkscape:zoom="0.70555558"
+     units="mm"
+     inkscape:document-units="mm"
+     showgrid="false"
+     id="namedview2696"
+     inkscape:window-height="1080"
+     inkscape:window-width="1920"
+     inkscape:pageshadow="2"
+     inkscape:pageopacity="0"
+     guidetolerance="10"
+     gridtolerance="10"
+     objecttolerance="10"
+     borderopacity="1"
+     bordercolor="#666666"
+     pagecolor="#ffffff" />
+  <defs
+     id="defs2230">
+    <marker
+       style="overflow:visible"
+       refY="0"
+       refX="0"
+       orient="auto"
+       id="DistanceX">
+      <path
+         id="path2218"
+         style="stroke:#000000;stroke-width:0.5"
+         d="M 3,-3 -3,3 M 0,-5 V 5" />
+    </marker>
+    <pattern
+       y="0"
+       x="0"
+       height="8"
+       width="8"
+       patternUnits="userSpaceOnUse"
+       id="Hatch">
+      <path
+         id="path2221"
+         linecap="square"
+         stroke-width="0.25"
+         stroke="#000000"
+         d="M8 4 l-4,4" />
+      <path
+         id="path2223"
+         linecap="square"
+         stroke-width="0.25"
+         stroke="#000000"
+         d="M6 2 l-4,4" />
+      <path
+         id="path2225"
+         linecap="square"
+         stroke-width="0.25"
+         stroke="#000000"
+         d="M4 0 l-4,4" />
+    </pattern>
+    <symbol
+       id="*MODEL_SPACE" />
+    <symbol
+       id="*PAPER_SPACE" />
+  </defs>
+  <g
+     id="g2686"
+     inkscape:label="0"
+     inkscape:groupmode="layer">
+    <path
+       id="path2542"
+       style="fill:none;stroke:#000000"
+       d="M 33.810938,1089.9785 H 162.31484" />
+    <path
+       id="path2544"
+       style="fill:none;stroke:#000000"
+       d="m 162.31484,1089.9785 v 11.3386" />
+    <path
+       id="path2546"
+       style="fill:none;stroke:#000000"
+       d="m 162.31484,1101.3171 h 37.7953" />
+    <path
+       id="path2548"
+       style="fill:none;stroke:#000000"
+       d="m 200.11014,1101.3171 v -11.3386" />
+    <path
+       id="path2550"
+       style="fill:none;stroke:#000000"
+       d="m 200.11014,1089.9785 h 302.3622" />
+    <path
+       id="path2552"
+       style="fill:none;stroke:#000000"
+       d="m 502.47234,1089.9785 v 11.3386" />
+    <path
+       id="path2554"
+       style="fill:none;stroke:#000000"
+       d="m 502.47234,1101.3171 h 37.7953" />
+    <path
+       id="path2556"
+       style="fill:none;stroke:#000000"
+       d="m 540.26764,1101.3171 v -11.3386" />
+    <path
+       id="path2558"
+       style="fill:none;stroke:#000000"
+       d="M 540.26764,1089.9785 H 734.91327" />
+    <path
+       id="path2560"
+       style="fill:none;stroke:#000000"
+       d="m 734.91327,1089.9785 v 11.3386" />
+    <path
+       id="path2562"
+       style="fill:none;stroke:#000000"
+       d="m 734.91327,1101.3171 h 37.79528" />
+    <path
+       id="path2564"
+       style="fill:none;stroke:#000000"
+       d="m 772.70855,1101.3171 v -11.3386" />
+    <path
+       id="path2566"
+       style="fill:none;stroke:#000000"
+       d="M 772.70855,1089.9785 H 967.35422" />
+    <path
+       id="path2568"
+       style="fill:none;stroke:#000000"
+       d="m 967.35422,1089.9785 v 11.3386" />
+    <path
+       id="path2570"
+       style="fill:none;stroke:#000000"
+       d="m 967.35422,1101.3171 h 37.79528" />
+    <path
+       id="path2572"
+       style="fill:none;stroke:#000000"
+       d="m 1005.1495,1101.3171 v -11.3386" />
+    <path
+       id="path2574"
+       style="fill:none;stroke:#000000"
+       d="m 1005.1495,1089.9785 h 302.3622" />
+    <path
+       id="path2576"
+       style="fill:none;stroke:#000000"
+       d="m 1307.5117,1089.9785 v 11.3386" />
+    <path
+       id="path2578"
+       style="fill:none;stroke:#000000"
+       d="m 1307.5117,1101.3171 h 37.7953" />
+    <path
+       id="path2580"
+       style="fill:none;stroke:#000000"
+       d="m 1345.307,1101.3171 v -11.3386" />
+    <path
+       id="path2582"
+       style="fill:none;stroke:#000000"
+       d="m 1345.307,1089.9785 h 128.5039" />
+    <path
+       id="path2584"
+       style="fill:none;stroke:#000000"
+       d="M 33.810938,1089.9785 V 904.78174" />
+    <path
+       id="path2586"
+       style="fill:none;stroke:#000000"
+       d="M 33.810938,273.60067 H 162.31484" />
+    <path
+       id="path2588"
+       style="fill:none;stroke:#000000"
+       d="m 1473.8109,273.60067 v 185.1968" />
+    <path
+       id="path2590"
+       style="fill:none;stroke:#000000"
+       d="M 162.31484,273.60067 V 262.26208" />
+    <path
+       id="path2592"
+       style="fill:none;stroke:#000000"
+       d="m 162.31484,262.26208 h 37.7953" />
+    <path
+       id="path2594"
+       style="fill:none;stroke:#000000"
+       d="m 200.11014,273.60067 h 302.3622" />
+    <path
+       id="path2596"
+       style="fill:none;stroke:#000000"
+       d="m 200.11014,262.26208 v 11.33859" />
+    <path
+       id="path2598"
+       style="fill:none;stroke:#000000"
+       d="M 502.47234,273.60067 V 262.26208" />
+    <path
+       id="path2600"
+       style="fill:none;stroke:#000000"
+       d="m 502.47234,262.26208 h 37.7953" />
+    <path
+       id="path2602"
+       style="fill:none;stroke:#000000"
+       d="M 540.26764,273.60067 H 734.91327" />
+    <path
+       id="path2604"
+       style="fill:none;stroke:#000000"
+       d="m 540.26764,262.26208 v 11.33859" />
+    <path
+       id="path2606"
+       style="fill:none;stroke:#000000"
+       d="M 734.91327,273.60067 V 262.26208" />
+    <path
+       id="path2608"
+       style="fill:none;stroke:#000000"
+       d="m 734.91327,262.26208 h 37.79528" />
+    <path
+       id="path2610"
+       style="fill:none;stroke:#000000"
+       d="M 772.70855,273.60067 H 967.35422" />
+    <path
+       id="path2612"
+       style="fill:none;stroke:#000000"
+       d="m 772.70855,262.26208 v 11.33859" />
+    <path
+       id="path2614"
+       style="fill:none;stroke:#000000"
+       d="M 967.35422,273.60067 V 262.26208" />
+    <path
+       id="path2616"
+       style="fill:none;stroke:#000000"
+       d="m 967.35422,262.26208 h 37.79528" />
+    <path
+       id="path2618"
+       style="fill:none;stroke:#000000"
+       d="m 1005.1495,273.60067 h 302.3622" />
+    <path
+       id="path2620"
+       style="fill:none;stroke:#000000"
+       d="m 1005.1495,262.26208 v 11.33859" />
+    <path
+       id="path2622"
+       style="fill:none;stroke:#000000"
+       d="M 1307.5117,273.60067 V 262.26208" />
+    <path
+       id="path2624"
+       style="fill:none;stroke:#000000"
+       d="m 1307.5117,262.26208 h 37.7953" />
+    <path
+       id="path2626"
+       style="fill:none;stroke:#000000"
+       d="m 1345.307,273.60067 h 128.5039" />
+    <path
+       id="path2628"
+       style="fill:none;stroke:#000000"
+       d="m 1345.307,262.26208 v 11.33859" />
+    <path
+       id="path2630"
+       style="fill:none;stroke:#000000"
+       d="M 33.810938,458.79747 V 273.60067" />
+    <path
+       id="path2632"
+       style="fill:none;stroke:#000000"
+       d="m 33.810938,458.79747 h -11.3386" />
+    <path
+       id="path2634"
+       style="fill:none;stroke:#000000"
+       d="m 22.472338,458.79747 v 37.7953" />
+    <path
+       id="path2636"
+       style="fill:none;stroke:#000000"
+       d="m 22.472338,496.59277 h 11.3386" />
+    <path
+       id="path2638"
+       style="fill:none;stroke:#000000"
+       d="M 33.810938,662.89197 V 496.59277" />
+    <path
+       id="path2640"
+       style="fill:none;stroke:#000000"
+       d="m 33.810938,662.89197 h -11.3386" />
+    <path
+       id="path2642"
+       style="fill:none;stroke:#000000"
+       d="m 22.472338,662.89197 v 37.7953" />
+    <path
+       id="path2644"
+       style="fill:none;stroke:#000000"
+       d="m 22.472338,700.68727 h 11.3386" />
+    <path
+       id="path2646"
+       style="fill:none;stroke:#000000"
+       d="M 33.810938,866.98644 V 700.68727" />
+    <path
+       id="path2648"
+       style="fill:none;stroke:#000000"
+       d="m 33.810938,866.98644 h -11.3386" />
+    <path
+       id="path2650"
+       style="fill:none;stroke:#000000"
+       d="m 22.472338,866.98644 v 37.7953" />
+    <path
+       id="path2652"
+       style="fill:none;stroke:#000000"
+       d="m 22.472338,904.78174 h 11.3386" />
+    <path
+       id="path2654"
+       style="fill:none;stroke:#000000"
+       d="m 1473.8109,458.79747 h 11.3386" />
+    <path
+       id="path2656"
+       style="fill:none;stroke:#000000"
+       d="m 1485.1495,458.79747 v 37.7953" />
+    <path
+       id="path2658"
+       style="fill:none;stroke:#000000"
+       d="m 1473.8109,496.59277 v 166.2992" />
+    <path
+       id="path2660"
+       style="fill:none;stroke:#000000"
+       d="m 1485.1495,496.59277 h -11.3386" />
+    <path
+       id="path2662"
+       style="fill:none;stroke:#000000"
+       d="m 1473.8109,662.89197 h 11.3386" />
+    <path
+       id="path2664"
+       style="fill:none;stroke:#000000"
+       d="m 1485.1495,662.89197 v 37.7953" />
+    <path
+       id="path2666"
+       style="fill:none;stroke:#000000"
+       d="M 1473.8109,700.68727 V 866.98644" />
+    <path
+       id="path2668"
+       style="fill:none;stroke:#000000"
+       d="m 1485.1495,700.68727 h -11.3386" />
+    <path
+       id="path2670"
+       style="fill:none;stroke:#000000"
+       d="m 1473.8109,866.98644 h 11.3386" />
+    <path
+       id="path2672"
+       style="fill:none;stroke:#000000"
+       d="m 1485.1495,866.98644 v 37.7953" />
+    <path
+       id="path2674"
+       style="fill:none;stroke:#000000"
+       d="M 1473.8109,904.78174 V 1089.9785" />
+    <path
+       id="path2676"
+       style="fill:none;stroke:#000000"
+       d="m 1485.1495,904.78174 h -11.3386" />
+    <path
+       id="path2678"
+       style="fill:none;stroke:#000000"
+       d="m 52.708541,292.4983 v 778.5826" />
+    <path
+       id="path2680"
+       style="fill:none;stroke:#000000"
+       d="M 52.708541,1071.0809 H 1454.9133" />
+    <path
+       id="path2682"
+       style="fill:none;stroke:#000000"
+       d="M 1454.9133,1071.0809 V 292.4983" />
+    <path
+       id="path2684"
+       style="fill:none;stroke:#000000"
+       d="M 1454.9133,292.4983 H 52.708541" />
+  </g>
+  <g
+     id="g2688"
+     inkscape:label="PROFILEEDGES"
+     inkscape:groupmode="layer" />
+  <g
+     id="g2690"
+     inkscape:label="SECTIONCUTEDGES"
+     inkscape:groupmode="layer" />
+  <desc
+     id="desc2692">6120-bottom &amp; bezel.dxf - scale = 1.000000, origin = (0.000000, 0.000000), method = manual</desc>
+</svg>
